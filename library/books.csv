@@ -1,0 +1,28 @@
+book_no,title,authors,category,copies
+B-01,The Yam Thief,Ada Obi,novel,3
+B-02,Rain on Zinc,Ada Obi,novel,2
+B-03,Cooking with Little,Musa Garba; Ngozi Bello,cooking,3
+B-04,First Steps in Python,Uche Ibe,computers,4
+B-05,The Long Bus Ride,Kunle Dada,novel,2
+B-06,Stars over Jos,Halima Sani,science,1
+B-07,Repair It Yourself,Tunde Cole; Uche Ibe,computers,2
+B-08,My Grandmother's Market,Ngozi Bello,history,2
+B-09, Rivers of the Delta,Ebi Tari,science,1
+B-10,Letters to Lagos,Ada Obi; Kunle Dada,novel,2
+B-11,The Small Farm,Musa Garba,science,2
+B-12,Songs for Children,Halima Sani; Ebi Tari,children,3
+B-13,The Clever Tortoise,Ngozi Bello,children,4
+B-14,Numbers Are Friends,Uche Ibe; Halima Sani,children,2
+B-15,A Short History of Trade,Bisi Alao,history,1
+B-16,The Night Market,Kunle Dada,novel,2
+B-03,Cooking with Little,Musa Garba; Ngozi Bello,cooking,3
+B-17,Kites,Bisi Alao,children,1
+B-18,Working with Wood,Tunde Cole,crafts,1
+B-19,The Yam Thief,Bisi Alao,children,1
+B-20,"Bread, Rice and Beans",Musa Garba,cooking,2
+B-21,Clay and Fire,Ebi Tari,crafts,1
+B-22,Learning Yoruba,Funmi Ajayi,languages,2
+B-23,Learning Hausa,Halima Sani,languages,2
+B-24,The Bridge,Kunle Dada; Bisi Alao,novel,1
+B-25,The Lost Page,,novel,1
+B-26,Maps of Nigeria,Ebi Tari,history,0

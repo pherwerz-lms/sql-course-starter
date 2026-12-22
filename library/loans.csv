@@ -1,0 +1,194 @@
+loan_no,member_no,member_name,book_no,title,lent_on,due_on,returned_on
+L-001,M-025,Ibrahim Lawal,B-15,A Short History of Trade,2026-01-05,2026-01-19,2026-01-08
+L-002,M-006,Amina Alabi,B-23,Learning Hausa,2026-01-06,2026-01-20,2026-01-31
+L-003,M-011,Grace Nwosu,B-01,The Yam Thief,2026-01-06,2026-01-20,2026-01-18
+L-004,M-016,Funke Alabi,B-16,The Night Market,2026-01-08,2026-01-22,
+L-005,M-007,Ibrahim Ojo,B-13,The Clever Tortoise,08/01/2026,22/01/2026,17/01/2026
+L-006,M-019,Chidi Yusuf,B-10,Letters to Lagos,2026-01-08,2026-01-22,2026-02-02
+L-007,M-003,Chidi Obi,B-20,"Bread, Rice and Beans",2026-01-09,2026-01-23,2026-01-21
+L-008,M-001,Chidi Alabi,B-17,Kites,2026-01-10,2026-01-24,2026-02-04
+L-009,M-030,Yemi Yusuf,B-02,Rain on Zinc,2026-01-10,2026-01-24,2026-01-24
+L-010,M-022,Ibrahim Bako,B-01,The Yam Thief,2026-01-10,2026-01-24,
+L-011,M-025,Ibrahim Lawal,B-24,The Bridge,2026-01-11,2026-01-25,2026-01-20
+L-012,M-023,Yemi Eze,B-15,A Short History of Trade,12/01/2026,26/01/2026,21/01/2026
+L-013,M-003,Chidi Obi,B-10,Letters to Lagos,2026-01-14,2026-01-28,2026-02-01
+L-014,M-029,Segun Bako,B-13,The Clever Tortoise,2026-01-14,2026-01-28,2026-02-16
+L-015,M-021,Funke Yusuf,B-22,Learning Yoruba,2026-01-16,2026-01-30,
+L-016,M-001,Chidi Alabi,B-17,Kites,2026-01-18,2026-02-01,2026-02-05
+L-017,M-010,Amina Ojo,B-12,Songs for Children,2026-01-18,2026-02-01,2026-02-12
+L-018,M-001,Chidi Alabi,B-10,Letters to Lagos,2026-01-18,2026-02-01,2026-02-12
+L-019,M-019,Chidi Yusuf,B-09,Rivers of the Delta,2026-01-19,2026-02-02,2026-02-02
+L-020,M-008,Amina Yusuf,B-10,Letters to Lagos,19/01/2026,02/02/2026,02/02/2026
+L-021,M-023,Yemi Eze,B-05,The Long Bus Ride,2026-01-20,2026-02-03,2026-01-29
+L-022,M-018,Halima Bako,B-01,The Yam Thief,2026-01-21,2026-02-04,
+L-023,M-018,Halima Bako,B-14,Numbers Are Friends,21/01/2026,04/02/2026,15/02/2026
+L-024,M-026,Yemi Obi,B-23,Learning Hausa,2026-01-22,2026-02-05,2026-01-28
+L-025,M-016,Funke Alabi,B-24,The Bridge,2026-01-22,2026-02-05,2026-01-28
+L-026,M-011,Grace Nwosu,B-09,Rivers of the Delta,2026-01-22,2026-02-05,
+L-027,M-011,Grace Nwosu,B-06,Stars over Jos,2026-01-22,2026-02-05,2026-02-16
+L-028,M-010,Amina Ojo,B-16,The Night Market,2026-01-23,2026-02-06,2026-02-01
+L-029,M-005,Grace Ojo,B-19,The Yam Thief,2026-01-23,2026-02-06,2026-01-29
+L-030,M-022,Ibrahim Bako,B-12,Songs for Children,2026-01-24,2026-02-07,2026-02-07
+L-031,M-020,Chidi Ojo,B-10,Letters to Lagos, 2026-01-24,2026-02-07,2026-02-07
+L-032,M-025,Ibrahim Lawal,B-23,Learning Hausa,2026-01-25,2026-02-08,2026-02-12
+L-033,M-021,Funke Yusuf,B-17,Kites,2026-01-26,2026-02-09,2026-02-13
+L-034,M-030,Yemi Yusuf,B-15,A Short History of Trade,2026-01-30,2026-02-13,2026-02-17
+L-035,M-017,Emeka Ojo,B-19,The Yam Thief,2026-01-30,2026-02-13,2026-02-24
+L-036,M-031,Segun Nwosu,B-22,Learning Yoruba,2026-02-01,2026-02-15,2026-03-06
+L-037,M-003,Chidi Obi,B-23,Learning Hausa,02/02/2026,16/02/2026,16/02/2026
+L-038,M-024,Yemi Ojo,B-14,Numbers Are Friends,2026-02-04,2026-02-18,2026-02-07
+L-039,M-024,Yemi Ojo,B-16,The Night Market,2026-02-04,2026-02-18,2026-02-18
+L-040,M-011,Grace Nwosu,B-02,Rain on Zinc,06/02/2026,20/02/2026,12/02/2026
+L-041,M-001,Chidi Alabi,B-19,The Yam Thief,2026-02-06,2026-02-20,2026-03-11
+L-042,M-010,Amina Ojo,B-05,The Long Bus Ride,2026-02-06,2026-02-20,2026-02-24
+L-043,M-024,Yemi Ojo,B-24,The Bridge,08/02/2026,22/02/2026,22/02/2026
+L-044,M-022,Ibrahim Bako,B-13,The Clever Tortoise,2026-02-11,2026-02-25,2026-03-16
+L-045,M-012,Grace Eze,B-15,A Short History of Trade,2026-02-13,2026-02-27,2026-02-27
+L-046,M-002,Halima Nwosu,B-23,Learning Hausa,2026-02-18,2026-03-04,2026-03-04
+L-047,M-024,Yemi Ojo,B-20,"Bread, Rice and Beans",2026-02-19,2026-03-05,2026-02-25
+L-048,M-020,Chidi Ojo,B-16,The Night Market,2026-02-19,2026-03-05,2026-03-09
+L-049,M-026,Yemi Obi,B-24,The Bridge,2026-02-19,2026-03-05,2026-02-28
+L-050,M-015,Funke Eze,B-07,Repair It Yourself,2026-02-20,2026-03-06,2026-03-06
+L-051,M-004,Funke Yusuf,B-24,The Bridge,21/02/2026,07/03/2026,18/03/2026
+L-052,M-019,Chidi Yusuf,B-08,My Grandmother's Market,2026-02-22,2026-03-08,2026-03-19
+L-053,M-099,Grace Ojo,B-22,Learning Yoruba,2026-02-22,2026-03-08,2026-03-12
+L-054,M-003,Chidi Obi,B-15,A Short History of Trade,2026-02-23,2026-03-09,2026-03-01
+L-055,M-021,Funke Yusuf,B-24,The Bridge,2026-02-24,2026-03-10,
+L-056,M-011,Grace Nwosu,B-11,The Small Farm,2026-02-24,2026-03-10,2026-03-29
+L-057,M-032,Grace Obi,B-05,The Long Bus Ride,2026-02-25,2026-03-11,2026-03-11
+L-058,M-005,Grace Ojo,B-08,My Grandmother's Market,2026-02-25,2026-03-11,2026-02-28
+L-059,M-018,Halima Bako,B-15,A Short History of Trade,27/02/2026,13/03/2026,24/03/2026
+L-060,M-029,Segun Bako,B-01,The Yam Thief,2026-02-28,2026-03-14,
+L-061,M-010,Amina Ojo,B-23,Learning Hausa,2026-03-02,2026-03-16,2026-03-16
+L-062,M-010,Amina Ojo,B-02,Rain on Zinc,2026-03-02,2026-03-16,2026-03-11
+L-063,M-030,Yemi Yusuf,B-01,The Yam Thief,2026-03-04,2026-03-18,2026-03-22
+L-064,M-018,Halima Bako,B-24,The Bridge,2026-03-04,2026-03-18,2026-04-06
+L-065,M-015,Funke Eze,B-16,The Night Market,2026-03-06,2026-03-20,2026-03-20
+L-066,M-029,Segun Bako,B-01,The Yam Thief,06/03/2026,20/03/2026,20/03/2026
+L-067,M-024,Yemi Ojo,B-05,The Long Bus Ride,2026-03-09,2026-03-23,2026-04-11
+L-068,M-024,Yemi Ojo,B-15,A Short History of Trade,2026-03-11,2026-03-25,2026-03-17
+L-069,M-032,Grace Obi,B-12,Songs for Children,12/03/2026,26/03/2026,21/03/2026
+L-070,M-021,Funke Yusuf,B-10,Letters to Lagos,2026-03-12,2026-03-26,2026-03-30
+L-071,M-012,Grace Eze,B-06,Stars over Jos,2026-03-16,2026-03-30,2026-03-28
+L-072,M-010,Amina Ojo,B-77,Learning Yoruba,2026-03-17,2026-03-31,2026-03-31
+L-073,M-003,Chidi Obi,B-10,Letters to Lagos,2026-03-18,2026-04-01,2026-04-12
+L-074,M-003,Chidi Obi,B-16,The Night Market,2026-03-19,2026-04-02,2026-04-06
+L-075,M-017,Emeka Ojo,B-01,The Yam Thief,2026-03-20,2026-04-03,2026-04-07
+L-076,M-008,Amina Yusuf,B-10,Letters to Lagos,2026-03-22,2026-04-05,2026-04-16
+L-077,M-019,Chidi Yusuf,B-19,The Yam Thief,22/03/2026,05/04/2026,09/04/2026
+L-078,M-020,Chidi Ojo,B-14,Numbers Are Friends,25/03/2026,08/04/2026,03/04/2026
+L-079,M-016,Funke Alabi,B-19,The Yam Thief,26/03/2026,09/04/2026,09/04/2026
+L-080,M-012,Grace Eze,B-15,A Short History of Trade,2026-03-26,2026-04-09,2026-04-09
+L-081,M-028,Yemi Bako,B-24,The Bridge,2026-03-28,2026-04-11,2026-04-06
+L-082,M-007,Ibrahim Ojo,B-15,A Short History of Trade,2026-03-29,2026-04-12,2026-04-01
+L-083,M-026,Yemi Obi,B-06,Stars over Jos,2026-03-29,2026-04-12,2026-04-23
+L-084,M-005,Grace Ojo,B-01,The Yam Thief,29/03/2026,12/04/2026,10/04/2026
+L-085,M-001,Chidi Alabi,B-07,Repair It Yourself,2026-03-29,2026-04-12,2026-04-23
+L-086,M-015,Funke Eze,B-16,The Night Market,2026-03-30,2026-04-13,2026-04-13
+L-087,M-003,Chidi Obi,B-12,Songs for Children,2026-04-01,2026-04-15,2026-04-04
+L-088,M-010,Amina Ojo,B-22,Learning Yoruba,2026-04-01,2026-04-15,2026-04-15
+L-089,M-010,Amina Ojo,B-01,The Yam Thief,01/04/2026,15/04/2026,
+L-090,M-016,Funke Alabi,B-23,Learning Hausa,02/04/2026,16/04/2026,11/04/2026
+L-091,M-017,Emeka Ojo,B-04,First Steps in Python,03/04/2026,17/04/2026,
+L-092,M-012,Grace Eze,B-05,The Long Bus Ride,,17/04/2026,28/04/2026
+L-093,M-024,Yemi Ojo,B-23,Learning Hausa,03/04/2026,17/04/2026,
+L-094,M-004,Funke Yusuf,B-16,The Night Market,2026-04-06,2026-04-20,2026-04-09
+L-095,M-013,Halima Ojo,B-12,Songs for Children,2026-04-06,2026-04-20,2026-05-01
+L-096,M-011,Grace Nwosu,B-15,A Short History of Trade,08/04/2026,22/04/2026,22/04/2026
+L-097,M-010,Amina Ojo,B-01,The Yam Thief,2026-04-09,2026-04-23,2026-04-12
+L-098,M-024,Yemi Ojo,B-16,The Night Market,10/04/2026,24/04/2026,19/04/2026
+L-099,M-001,Chidi Alabi,B-22,Learning Yoruba,2026-04-10,2026-04-24,2026-04-16
+L-100,M-010,Amina Ojo,B-12,Songs for Children,2026-04-10,2026-04-24,2026-04-24
+L-101,M-033,Amina Obi,B-10,Letters to Lagos,2026-04-11,2026-04-25,2026-05-14
+L-102,M-034,Chidi Lawal,B-08,My Grandmother's Market,2026-04-12,2026-04-26,2026-05-15
+L-103,M-005,Grace Ojo,B-11,The Small Farm,2026-04-13,2026-04-27,2025-12-24
+L-104,M-018,Halima Bako,B-12,Songs for Children,14/04/2026,2026-13-05,28/04/2026
+L-105,M-014,Blessing Lawal,B-19,The Yam Thief,2026-04-15,2026-04-29,2026-05-03
+L-106,M-006,Amina Alabi,B-10,Letters to Lagos,2026-04-16,2026-04-30,2026-04-28
+L-107,M-026,Yemi Obi,B-01,The Yam Thief,2026-04-16,2026-04-30,2026-05-11
+L-108,M-019,Chidi Yusuf,B-15,A Short History of Trade,2026-04-17,2026-05-01,2026-04-20
+L-109,M-025,Ibrahim Lawal,B-16,The Night Market,17/04/2026,01/05/2026,29/04/2026
+L-110,M-025,Ibrahim Lawal,B-24,The Bridge,2026-04-19,2026-05-03,2026-05-07
+L-111,M-024,Yemi Ojo,B-22,Learning Yoruba,2026-04-21,2026-05-05,2026-05-05
+L-112,M-016,Funke Alabi,B-22,Learning Yoruba,2026-04-21,2026-05-05,2026-04-24
+L-113,M-008,Amina Yusuf,B-04,First Steps in Python,2026-04-21,2026-05-05,
+L-114,M-010,Amina Ojo,B-24,The Bridge,2026-04-22,2026-05-06,2026-05-17
+L-115,M-031,Segun Nwosu,B-01,The Yam Thief,2026-04-23,2026-05-07,
+L-116,M-022,Ibrahim Bako,B-03,Cooking with Little,2026-04-26,2026-05-10,2026-05-02
+L-117,M-031,Segun Nwosu,B-15,A Short History of Trade,2026-04-26,2026-05-10,2026-04-29
+L-118,M-018,Halima Bako,B-17,Kites,2026-04-27,2026-05-11,2026-05-06
+L-119,M-003,Chidi Obi,B-16,The Night Market,2026-04-27,2026-05-11,2026-04-30
+L-120,M-004,Funke Yusuf,B-04,First Steps in Python,27/04/2026,11/05/2026,06/05/2026
+L-121,M-012,Grace Eze,B-10,Letters to Lagos,2026-04-29,2026-05-13,2026-05-17
+L-122,M-005,Grace Ojo,B-01,The Yam Thief,2026-05-01,2026-05-15,2026-05-15
+L-123,M-032,Grace Obi,B-24,The Bridge,2026-05-02,2026-05-16,2026-06-04
+L-124,M-003,Chidi Obi,B-23,Learning Hausa,2026-05-03,2026-05-17,2026-05-28
+L-125,M-025,Ibrahim Lawal,B-10,Letters to Lagos,2026-05-03,2026-05-17,2026-05-12
+L-126,M-030,Yemi Yusuf,B-15,A Short History of Trade,05/05/2026,19/05/2026,19/05/2026
+L-127,M-012,Grace Eze,B-01,The Yam Thief,2026-05-08,2026-05-22,2026-05-26
+L-128,M-017,Emeka Ojo,B-14,Numbers Are Friends,2026-05-09,2026-05-23,2026-06-03
+L-129,M-006,Amina Alabi,B-04,First Steps in Python,2026-05-09,2026-05-23,2026-05-12
+L-130,M-033,Amina Obi,B-15,A Short History of Trade,2026-05-10,2026-05-24,2026-05-28
+L-131,M-003,Chidi Obi,B-12,Songs for Children,2026-05-12,2026-05-26,2026-05-26
+L-132,M-028,Yemi Bako,B-02,Rain on Zinc,2026-05-12,2026-05-26,2026-05-21
+L-133,M-017,Emeka Ojo,B-01,The Yam Thief,2026-05-15,2026-05-29,
+L-134,M-033,Amina Obi,B-16,The Night Market,2026-05-17,2026-05-31,
+L-135,M-034,Chidi Lawal,B-06,Stars over Jos,2026-05-18,2026-06-01,2026-05-21
+L-136,M-007,Ibrahim Ojo,B-14,Numbers Are Friends,18/05/2026,01/06/2026,20/06/2026
+L-137,M-022,Ibrahim Bako,B-01,The Yam Thief,20/05/2026,03/06/2026,29/05/2026
+L-138,M-014,Blessing Lawal,B-10,Letters to Lagos,2026-05-20,2026-06-03,2026-05-29
+L-139,M-002,Halima Nwosu,B-05,The Long Bus Ride,2026-05-21,2026-06-04,2026-06-02
+L-140,M-011,Grace Nwosu,B-16,The Night Market,2026-05-23,2026-06-06,2026-05-29
+L-137,M-022,Ibrahim Bako,B-01,The Yam Thief,20/05/2026,03/06/2026,29/05/2026
+L-141,M-018,Halima Bako,B-20,"Bread, Rice and Beans",2026-05-23,2026-06-06,2026-06-04
+L-142,M-024,Yemi Ojo,B-16,The Night Market,2026-05-24,2026-06-07,2026-06-02
+L-143,M-013,Halima Ojo,B-15,A Short History of Trade,25/05/2026,08/06/2026,12/06/2026
+L-144,M-028,Yemi Bako,B-22,Learning Yoruba,26/05/2026,09/06/2026,09/06/2026
+L-145,M-028,Yemi Bako,B-14,Numbers Are Friends,2026-05-28,2026-06-11,2026-06-03
+L-146,M-018,Halima Bako,B-01,The Yam Thief,2026-05-30,2026-06-13,2026-06-24
+L-147,M-008,Amina Yusuf,B-23,Learning Hausa,2026-05-30,2026-06-13,2026-06-24
+L-148,M-025,Ibrahim Lawal,B-15,A Short History of Trade,2026-05-31,2026-06-14,2026-07-03
+L-149,M-010,Amina Ojo,B-24,The Bridge,2026-06-01,2026-06-15,2026-06-10
+L-150,M-026,Yemi Obi,B-17,Kites,2026-06-03,2026-06-17,2026-07-06
+L-151,M-014,Blessing Lawal,B-24,The Bridge,2026-06-04,2026-06-18,2026-06-18
+L-152,M-015,Funke Eze,B-19,The Yam Thief,2026-06-04,2026-06-18,2026-06-10
+L-153,M-003,Chidi Obi,B-19,The Yam Thief,04/06/2026,18/06/2026,18/06/2026
+L-154,M-032,Grace Obi,B-09,Rivers of the Delta,2026-06-05,2026-06-19,2026-06-17
+L-155,M-020,Chidi Ojo,B-02,Rain on Zinc,2026-06-05,2026-06-19,2026-06-23
+L-156,M-025,Ibrahim Lawal,B-22,Learning Yoruba,06/06/2026,20/06/2026,20/06/2026
+L-157,M-013,Halima Ojo,B-14,Numbers Are Friends,2026-06-06,2026-06-20,2026-06-18
+L-158,M-030,Yemi Yusuf,B-08,My Grandmother's Market,2026-06-07,2026-06-21,2026-06-10
+L-159,M-030,Yemi Yusuf,B-19,The Yam Thief,2026-06-07,2026-06-21,2026-06-25
+L-160,M-007,Ibrahim Ojo,B-17,Kites,2026-06-08,2026-06-22,2026-06-14
+L-161,M-014,Blessing Lawal,B-03,Cooking with Little,2026-06-08,2026-06-22,2026-06-14
+L-162,M-029,Segun Bako,B-05,The Long Bus Ride,2026-06-08,2026-06-22,2026-06-22
+L-163,M-005,Grace Ojo,B-24,The Bridge,09/06/2026,23/06/2026,23/06/2026
+L-164,M-012,Grace Eze,B-24,The Bridge,09/06/2026,23/06/2026,21/06/2026
+L-165,M-011,Grace Nwosu,B-19,The Yam Thief,2026-06-10,2026-06-24,
+L-166,M-034,Chidi Lawal,B-23,Learning Hausa,2026-06-12,2026-06-26,2026-06-30
+L-167,M-014,Blessing Lawal,B-16,The Night Market,2026-06-12,2026-06-26,2026-06-30
+L-168,M-011,Grace Nwosu,B-12,Songs for Children,2026-06-16,2026-06-30,
+L-169,M-034,Chidi Lawal,B-15,A Short History of Trade,2026-06-13,2026-06-27,2026-06-30
+L-170,M-025,Ibrahim Lawal,B-16,The Night Market,2026-06-15,2026-06-29,2026-06-21
+L-171,M-028,Yemi Bako,B-09,Rivers of the Delta,2026-06-17,2026-07-01,2026-06-20
+L-172,M-016,Funke Alabi,B-14,Numbers Are Friends,2026-06-17,2026-07-01,2026-07-05
+L-173,M-021,Funke Yusuf,B-04,First Steps in Python,2026-06-17,2026-07-01,2026-06-20
+L-174,M-001,Chidi Alabi,B-16,The Night Market,2026-06-18,2026-07-02,
+L-175,M-024,Yemi Ojo,B-15,A Short History of Trade,2026-06-19,2026-07-03,
+L-176,M-023,Yemi Eze,B-11,The Small Farm,2026-06-20,2026-07-04,2026-06-26
+L-177,M-019,Chidi Yusuf,B-24,The Bridge,2026-06-20,2026-07-04,2026-07-08
+L-178,M-019,Chidi Yusuf,B-11,The Small Farm,2026-06-20,2026-07-04,
+L-179,M-010,Amina Ojo,B-10,Letters to Lagos,2026-06-22,2026-07-06,2026-07-06
+L-180,M-022,Ibrahim Bako,B-22,Learning Yoruba,2026-06-22,2026-07-06,2026-07-04
+L-181,M-013,Halima Ojo,B-02,Rain on Zinc,2026-06-23,2026-07-07,
+L-182,M-002,Halima Nwosu,B-06,Stars over Jos,2026-06-24,2026-07-08,
+L-183,M-015,Funke Eze,B-19,The Yam Thief,2026-06-25,2026-07-09,
+L-184,M-022,Ibrahim Bako,B-14,Numbers Are Friends,2026-06-25,2026-07-09,2026-07-09
+L-185,M-026,Yemi Obi,B-24,The Bridge,2026-06-27,2026-07-11,2026-07-03
+L-186,M-011,Grace Nwosu,B-11,The Small Farm,2026-06-30,2026-07-14,
+L-187,M-014,Blessing Lawal,B-16,The Night Market,30/06/2026,14/07/2026,06/07/2026
+L-188,M-024,Yemi Ojo,B-05,The Long Bus Ride,2026-07-01,2026-07-15,
+L-189,M-013,Halima Ojo,B-16,The Night Market,2026-07-01,2026-07-15,
+L-190,M-005,Grace Ojo,B-24,The Bridge,2026-07-02,2026-07-16,
+L-191,M-035,,B-04,First Steps in Python,2026-07-02,2026-07-16,
+L-192,M-002,Halima Nwosu,B-25,The Lost Page,2026-07-02,2026-07-16,
