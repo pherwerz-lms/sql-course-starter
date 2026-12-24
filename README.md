@@ -10,3 +10,7 @@ These files belong to the course "SQL and relational databases" by pherwerz. All
 | `library/members.csv`, `books.csv`, `loans.csv`, `fines.csv` | the raw files for the project. They are untidy on purpose. |
 
 You need Python 3.11 or newer. `make_shop.py` uses only what comes with Python.
+
+## Licence
+
+The code and the invented data in this repository are under the MIT licence: see `LICENSE`. You may copy, change and publish them, as long as the notice stays.
